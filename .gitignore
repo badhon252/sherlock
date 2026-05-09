@@ -10,7 +10,6 @@ poetry.lock
 .tox/
 
 # Editor Configurations
-.vscode/
 .idea/
 
 # Python
@@ -45,3 +44,5 @@ tests/.excluded_sites
 
 # Vim swap files
 *.swp
+config.bat
+node_modules
